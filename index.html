@@ -49,6 +49,7 @@ tr.hide{display:none}.c-hide{display:none}
 #zoomc button{all:unset;cursor:pointer;padding:2px 8px;font-weight:700;border-radius:999px}
 #zoomc button:hover{background:var(--head)}
 @media (max-width:600px){.top .inner{padding-block:10px 8px}h1{font-size:26px}.sub{display:none}.stat{padding:6px 10px}.stat .v{font-size:16px}td.nom,th.nom{min-width:140px;max-width:150px}}
+.stats{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.stat{padding:6px 12px}.stat .v{font-size:16px}
 </style>
 </head>
 <body>
@@ -59,13 +60,13 @@ tr.hide{display:none}.c-hide{display:none}
 <p class="sub">Registro de asistencia a reuniones 2026</p>
 </div></header>
 <main class="inner">
-<div class="stats" id="stats"></div>
 <div class="tools">
 <input id="q" type="search" placeholder="Buscar nombre…" aria-label="Buscar nombre">
 <select id="tipo" aria-label="Tipo de reunión"></select>
 <label class="chk"><input type="checkbox" id="solo" checked> Solo quienes han asistido</label>
 </div>
 <div class="box"><table><thead id="th"></thead><tbody id="tb"></tbody><tfoot id="tf"></tfoot></table></div>
+<div class="stats" id="stats"></div>
 <p class="nota">Copia de solo lectura. Datos al 15/12/2026.</p>
 </main>
 </div>
